@@ -8,4 +8,4 @@
 * Zach Irving - Z-irving
 
 *Project Part 2 Deliverables:*
-* "Product Backlog":https://github.com/orgs/CMPUT301F24apiary/projects/1/settings
+* "Product Backlog":https://github.com/orgs/CMPUT301F24apiary/projects/1/views/1
