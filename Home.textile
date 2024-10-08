@@ -9,3 +9,4 @@
 
 *Project Part 2 Deliverables:*
 * "Product Backlog":https://github.com/orgs/CMPUT301F24apiary/projects/1/views/1
+* "CRC Cards":https://github.com/CMPUT301F24apiary/apiary-events/wiki/CRC-Cards
