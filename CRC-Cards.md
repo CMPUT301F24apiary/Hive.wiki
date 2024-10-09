@@ -15,7 +15,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Name | Event |
-| Username | RoleDelegation |
+| Username | RoleDelegator |
 | Device ID |  |
 | Profile Picture |  |
 | Email |  |
@@ -35,3 +35,8 @@
 | --- | --- |
 | ID user based on device ID| User |
 | Work with Firebase for roles and log in||
+
+### Entrant
+| Responsibilities | Collaborators |
+| --- | --- |
+|
