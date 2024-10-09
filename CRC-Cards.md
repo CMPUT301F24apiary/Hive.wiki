@@ -25,12 +25,12 @@
 | Get user's lottery entries ||
 | Assign different interface depending on role ||
 
-### RoleDelegation
+### RoleDelegator
 | Responsibilities | Collaborators |
 | --- | --- |
 | Delegate roles to users | User |
 
-### DeviceAuthentication
+### DeviceAuthenticator
 | Responsibilities | Collaborators |
 | --- | --- |
 | ID user based on device ID| User |
