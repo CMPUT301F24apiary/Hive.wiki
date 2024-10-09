@@ -14,10 +14,24 @@
 ### User
 | Responsibilities | Collaborators |
 | --- | --- |
-| Name |  |
-| Username |  |
+| Name | Event |
+| Username | RoleDelegation |
 | Device ID |  |
 | Profile Picture |  |
 | Email |  |
 | Phone Number |  |
 | Role | |
+| Access event information based on roles ||
+| Get user's lottery entries ||
+| Assign different interface depending on role ||
+
+### RoleDelegation
+| Responsibilities | Collaborators |
+| --- | --- |
+| Delegate roles to users | User |
+
+### DeviceAuthentication
+| Responsibilities | Collaborators |
+| --- | --- |
+| ID user based on device ID| User |
+| Work with Firebase for roles and log in||
