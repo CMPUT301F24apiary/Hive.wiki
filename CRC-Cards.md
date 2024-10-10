@@ -139,12 +139,12 @@
 
 ## Images
 
-## Image Controller
+### Image Controller
 | Responsibilities | Collaborators |
 | --- | --- |
 | Communicate with DB to perform operations ||
 
-## ImageDB
+### ImageDB
 | Responsibilities | Collaborators |
 | --- | --- |
 
