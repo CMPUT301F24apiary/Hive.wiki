@@ -17,7 +17,7 @@
 | --- | --- |
 | Name | Event |
 | Username | RoleDelegator |
-| Device ID |  |
+| Device ID | DeviceAuthenticator |
 | Profile Picture |  |
 | Email |  |
 | Phone Number |  |
@@ -37,23 +37,38 @@
 | ID user based on device ID| User |
 | Work with Firebase for roles and log in||
 
-### Entrant
-| Responsibilities | Collaborators |
-| --- | --- |
-|
-
 ### QR
 | Responsibilities | Collaborators |
 | --- | --- |
 | Generate QR Code | Event |
 | Interact with Firebase to store QR data |  |
 
-
 ### Facility
 | Responsibilities | Collaborators |
 | --- | --- |
-| Facility Name | |
+| Facility Name | Event |
 | Facility Location | |
 | Contact Info | |
 | Services/Amenities Offered ||
 
+### Image
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores images |  |
+| Provides ability to add and delete images ||
+| Provides different sized images? (e.g. full-size, thumbnail) ||
+
+
+### ProfilePicture
+| Responsibilities | Collaborators |
+| --- | --- |
+| Holds profile picture for user | Image |
+| Auto-generates a profile picture if user does not provide one | User |
+|  ||
+
+
+### EventPoster
+| Responsibilities | Collaborators |
+| --- | --- |
+| Holds event poster images for events | Image |
+|  | Event |
