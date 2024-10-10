@@ -3,13 +3,14 @@
 | --- | --- |
 | Title | User |
 | Date | Facility |
-| Location ||
+| Location | QR |
 | Cost ||
 | Number of allowed participants ||
 | Number of allowed entrants ||
 | List of entrants ||
 | List of participants ||
 | Generates list of invited entrants ||
+| Holds reference to QR code ||
 
 ### User
 | Responsibilities | Collaborators |
@@ -40,3 +41,19 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |
+
+### QR
+| Responsibilities | Collaborators |
+| --- | --- |
+| Generate QR Code | Event |
+| Interact with Firebase to store QR data |  |
+
+
+### Facility
+| Responsibilities | Collaborators |
+| --- | --- |
+| Facility Name | |
+| Facility Location | |
+| Contact Info | |
+| Services/Amenities Offered ||
+
