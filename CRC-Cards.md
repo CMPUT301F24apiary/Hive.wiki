@@ -66,9 +66,22 @@
 | Auto-generates a profile picture if user does not provide one | User |
 |  ||
 
-
 ### EventPoster
 | Responsibilities | Collaborators |
 | --- | --- |
 | Holds event poster images for events | Image |
 |  | Event |
+
+### Notification
+| Responsibilities | Collaborators |
+| --- | --- |
+| Notification type ||
+| Heading/Title ||
+| Message ||
+| Provide ability to respond to notification ||
+
+### NotificationSettings
+| Responsibilities | Collaborators |
+| --- | --- |
+| Provide notification settings | User |
+| Store these settings per user ||
