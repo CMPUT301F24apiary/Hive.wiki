@@ -103,6 +103,7 @@
 ### ImageDB
 | Responsibilities | Collaborators |
 | --- | --- |
+| Connect to firebase DB "images" collection | |
 
 ### Image
 | Responsibilities | Collaborators |
