@@ -1,24 +1,10 @@
 ## Profile
 
-### ProfileActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display user's information | User |
-| Give the user ability to switch to edit mode | EditProfileActivity |
-
-### EditProfileActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display user's current information | User |
-| Give the user ability to edit information | ProfileController |
-| Give the user ability to save the new info ||
-
 ### ProfileController
 | Responsibilities | Collaborators |
 | --- | --- |
 | DB operations - CRUD | ProfileDB |
 | Create/alter User object with current user's info | User |
-|| EditProfileActivity |
 
 ### ProfileDB
 | Responsibilities | Collaborators |
@@ -53,26 +39,11 @@
 
 ## Events
 
-### EventActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display event details | Event |
-| If the user has organizer role and is event creator, allow them to switch to edit mode | EventController |
-|  | EditEventActivity |
-
-### EditEventActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Allow user to edit info | Event |
-| Validate new info | EventController |
-| Offer user ability to save new info ||
-
 ### EventController
 | Responsibilities | Collaborators |
 | --- | --- |
 | DB operations - CRUD | EventDB |
 | Create/alter Event object with current user's info | Event |
-|| EditEventActivity |
 
 ### EventDB
 | Responsibilities | Collaborators |
@@ -102,26 +73,11 @@
 
 ## Facilities
 
-### FacilityActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display facility details | Facility |
-| If the user has organizer role and is facility owner/manager, allow them to switch to edit mode | FacilityController |
-|  | EditFacilityActivity |
-
-### EditFacilityActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Allow user to edit info | Facility |
-| Validate new info | FacilityController |
-| Offer user ability to save new info ||
-
 ### FacilityController
 | Responsibilities | Collaborators |
 | --- | --- |
 | DB operations - CRUD | FacilityDB |
 | Create/alter Facility object with current user's info | Facility |
-|| EditFacilityActivity |
 
 ### FacilityDB
 | Responsibilities | Collaborators |
@@ -169,12 +125,6 @@
 
 ## Notifications
 
-### NotifcationSettingsActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Show user their current notification settings ||
-| Allow user to adjust the settings ||
-
 ### NotificationController
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -196,26 +146,6 @@
 | Store these settings per user ||
 
 ## Admin
-
-### AdminProfileViewActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display all profiles in list to user ||
-
-### AdminImageViewAcitivty
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display all images in list to user ||
-
-### AdminEventViewActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display all events in list to user ||
-
-### AdminFacilityViewActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Display all facilities in list to user ||
 
 ### AdminController
 | Responsibilities | Collaborators |
