@@ -1,1 +1,1 @@
-![](https://www.figma.com/design/HMWGSW2rXw8h2sG297IUxj/storyboard-draft-(my-ver)?node-id=0-1&node-type=canvas&t=q6Ox9W55z8LZahbG-0)
+**Story Board Screen Descriptions**
