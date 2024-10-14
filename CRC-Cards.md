@@ -75,6 +75,7 @@
 | --- | --- |
 | Generate QR Code | Event |
 | Interact with Firebase to store QR data | EventController |
+| Allow entrants to sign up via QR code | Entrant |
 
 ## Facilities
 
@@ -137,6 +138,8 @@
 | --- | --- |
 | DB operations - RU | NotificationSettingsActivity |
 | Communicate with controller to send/receive info ||
+| Manage notifications when entrants are selected or rejected |
+| Handle notification opt-out preferences |
 
 ### Notification
 | Responsibilities | Collaborators |
