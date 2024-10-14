@@ -78,6 +78,7 @@
 | --- | --- |
 | DB operations - CRUD | FacilityDB |
 | Create/alter Facility object with current user's info | Facility |
+| Create and Manage facility | Facility, Event |
 
 ### FacilityDB
 | Responsibilities | Collaborators |
