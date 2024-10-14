@@ -44,6 +44,11 @@
 | --- | --- |
 | DB operations - CRUD | EventDB |
 | Create/alter Event object with current user's info | Event |
+| Enable / Disable geolocation | Event, Facility |
+| Display chosen entrants | Entrant, Notification |
+| Display cancelled entrants | 
+| Display final list of registered entrants |
+| Remove entrants who did not sign up for event |
 
 ### EventDB
 | Responsibilities | Collaborators |
