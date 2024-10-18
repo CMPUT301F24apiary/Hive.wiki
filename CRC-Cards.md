@@ -59,16 +59,39 @@
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| Title | User |
+| Title | QR |
 | Date | Facility |
-| Location | QR |
+| Location | UserList |
 | Cost ||
-| Number of allowed participants ||
-| Number of allowed entrants ||
-| List of entrants ||
-| List of participants ||
-| Generates list of invited entrants ||
 | Holds reference to QR code ||
+
+### UserList (Abstract?)
+| Responsibilities | Collaborators |
+| --- | --- |
+| List of Users | User |
+| Related Event | Event |
+
+### EntrantList (extends UserList)
+| Responsibilities | Collaborators |
+| --- | --- |
+| List of Users | User |
+| Related Event | Event |
+| Number of allowed entrants (optional)  | ParticipantList |
+| Generates list of invites participants (the lottery) | WaitingList |
+| Places remaining users in waiting List if user wants ||
+
+### WaitingList (extends UserList)
+| Responsibilities | Collaborators |
+| --- | --- |
+| List of Users | User |
+| Related Event | Event |
+
+### ParticipantList (extends UserList)
+| Responsibilities | Collaborators |
+| --- | --- |
+| List of Users | User |
+| Related Event | Event |
+| Number of allowed participants ||
 
 ### QR
 | Responsibilities | Collaborators |
@@ -164,3 +187,10 @@
 || EventDB |
 || ImageDB |
 || FacilityDB |
+
+## DB
+
+### FirebaseManager
+| Responsibilities | Collaborators |
+| --- | --- |
+| Establish connection to firebase and provide it to all models  | |
