@@ -14,3 +14,4 @@
 
 *Project Part 3 Deliverables:*
 * "UML Diagram":https://github.com/CMPUT301F24apiary/Hive/wiki/UML
+* "Sprint Planning and Reviews":https://github.com/CMPUT301F24apiary/Hive/wiki/Sprint-Planning-and-Reviews
