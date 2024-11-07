@@ -11,3 +11,6 @@
 * "Product Backlog":https://github.com/orgs/CMPUT301F24apiary/projects/1/views/1
 * "CRC Cards":https://github.com/CMPUT301F24apiary/apiary-events/wiki/CRC-Cards
 * "User Interface Mockups and Storyboard":https://github.com/CMPUT301F24apiary/Hive/wiki/UI-Mockups-and-Storyboard
+
+*Project Part 3 Deliverables:*
+* "URL Diagram":https://github.com/CMPUT301F24apiary/Hive/wiki/UML
