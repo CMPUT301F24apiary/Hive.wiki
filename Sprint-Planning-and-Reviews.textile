@@ -1,4 +1,4 @@
-October 13-20: 
+**October 13-20:
 * Zach set up android studio project and Firebase
 * Vidhi locked main branch so we require 2 approvals before merging to main
 
