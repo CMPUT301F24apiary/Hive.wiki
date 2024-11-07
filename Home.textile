@@ -13,4 +13,4 @@
 * "User Interface Mockups and Storyboard":https://github.com/CMPUT301F24apiary/Hive/wiki/UI-Mockups-and-Storyboard
 
 *Project Part 3 Deliverables:*
-* "URL Diagram":https://github.com/CMPUT301F24apiary/Hive/wiki/UML
+* "UML Diagram":https://github.com/CMPUT301F24apiary/Hive/wiki/UML
