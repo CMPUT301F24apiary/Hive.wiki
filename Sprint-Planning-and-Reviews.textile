@@ -1,0 +1,27 @@
+October 13-20: 
+* Zach set up android studio project and Firebase
+* Vidhi locked main branch so we require 2 approvals before merging to main
+
+October 20-27:
+* Dina completed US 01.02.01 and US 01.02.02
+* Aleena completed 
+* Zach completed
+* Hrittija completed
+* Vidhi completed
+
+October 27-November 3:
+* Dina completed US 01.03.01 and US 01.03.02
+* Aleena completed 
+* Zach completed
+* Hrittija completed
+* Vidhi completed
+
+November 3-8: 
+* Dina completed test cases for model and control classes + completed UML + updated storyboard
+* Aleena completed 
+* Zach completed
+* Hrittija completed
+* Vidhi completed
+
+
+
