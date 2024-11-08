@@ -7,21 +7,21 @@
 * Aleena completed US 01.04.01 and US 01.04.02
 * Zach completed 03.04.01
 * Hrittija completed 02.01.03
-* Vidhi completed
+* Vidhi completed firebase class, user class, 01.07.01
 
 *October 27-November 3:*
 * Dina completed US 01.03.01 and US 01.03.02
 * Aleena completed US 01.05.02 and added role selection page.
 * Zach completed 03.01.01 and the event detail page
 * Hrittija completed 02.02.03,02.04.01 and 02.03.01(add events page)
-* Vidhi completed
+* Vidhi completed first time sign up page, 01.02.01
 
 *November 3-8:*
 * Dina completed test cases for model and control classes + completed UML + updated storyboard
 * Aleena completed US 01.04.03 and test cases and UML
 * Zach completed 03.03.01, 03.06.01, test cases and UML
 * Hrittija completed test cases, organizerEventList and UML
-* Vidhi completed
+* Vidhi completed test cases, UML, updated storyboard. 
 
 
 
