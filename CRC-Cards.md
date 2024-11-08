@@ -6,11 +6,6 @@
 | DB operations - CRUD | ProfileDB |
 | Create/alter User object with current user's info | User |
 
-### ProfileDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Connect to firebase DB, profiles collection | ProfileController |
-| Utilize ProfileController to pass info back and forth ||
 
 ### User
 | Responsibilities | Collaborators |
@@ -49,12 +44,6 @@
 | Display cancelled entrants | Entrant |
 | Display final list of registered entrants | Entrant |
 | Remove entrants who did not sign up for event | Entrant, Notification |
-
-### EventDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Connect to firebase DB, events collection | EventController |
-| Communicate with EventController to send and manipulate data ||
 
 ### Event
 | Responsibilities | Collaborators |
@@ -109,12 +98,6 @@
 | Create/alter Facility object with current user's info | Facility |
 | Create and Manage facility | Facility, Event |
 
-### FacilityDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Connect to firebase DB, facilities collection | FacilityController |
-| Communicate with FacilityController to send and manipulate data ||
-
 ### Facility
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -129,30 +112,6 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Communicate with DB to perform operations ||
-
-### ImageDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Connect to firebase DB "images" collection | |
-
-### Image
-| Responsibilities | Collaborators |
-| --- | --- |
-| Stores images |  |
-| Provides ability to add and delete images ||
-| Provides different sized images? (e.g. full-size, thumbnail) ||
-
-### ProfilePicture
-| Responsibilities | Collaborators |
-| --- | --- |
-| Holds profile picture for user | Image |
-| Auto-generates a profile picture if user does not provide one | User |
-
-### EventPoster
-| Responsibilities | Collaborators |
-| --- | --- |
-| Holds event poster images for events | Image |
-|  | Event |
 
 ## Notifications
 
@@ -178,19 +137,9 @@
 | Provide notification settings | User |
 | Store these settings per user ||
 
-## Admin
-
-### AdminController
-| Responsibilities | Collaborators |
-| --- | --- |
-| Communicate with all relevant DBs to perform CRUD operations| ProfileDB |
-|| EventDB |
-|| ImageDB |
-|| FacilityDB |
-
 ## DB
 
-### FirebaseManager
+### FirebaseController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Establish connection to firebase and provide it to all models  | |
