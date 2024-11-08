@@ -6,21 +6,21 @@
 * Dina completed US 01.02.01 and US 01.02.02
 * Aleena completed US 01.04.01 and US 01.04.02
 * Zach completed
-* Hrittija completed
+* Hrittija completed 02.01.03
 * Vidhi completed
 
 *October 27-November 3:*
 * Dina completed US 01.03.01 and US 01.03.02
 * Aleena completed US 01.05.02 and added role selection page.
 * Zach completed
-* Hrittija completed
+* Hrittija completed 02.02.03,02.04.01 and 02.03.01(add events page)
 * Vidhi completed
 
 *November 3-8:*
 * Dina completed test cases for model and control classes + completed UML + updated storyboard
 * Aleena completed US 01.04.03 and test cases and UML
 * Zach completed
-* Hrittija completed
+* Hrittija completed test cases, organizerEventList and UML
 * Vidhi completed
 
 
