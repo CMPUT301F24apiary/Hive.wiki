@@ -16,12 +16,34 @@
 * Hrittija completed 02.02.03,02.04.01 and 02.03.01(add events page)
 * Vidhi completed first time sign up page, 01.02.01
 
-*November 3-8:*
+*November 3-10:*
 * Dina completed test cases for model and control classes + completed UML + updated storyboard
 * Aleena completed US 01.04.03 and test cases and UML
 * Zach completed 03.03.01, 03.06.01, test cases and UML
 * Hrittija completed test cases, organizerEventList and UML
 * Vidhi completed test cases, UML, updated storyboard. 
+
+*November 10-17*
+* Dina completed US 01.06.01
+* Aleena completed
+* Zach completed 
+* Hrittija completed
+* Vidhi completed
+
+*November 17-24 *
+* Dina completed US 01.06.02, US 01.01.01, US 01.01.02"
+* Aleena completed
+* Zach completed 
+* Hrittija completed
+* Vidhi completed
+
+*November 24-December 2*
+* Dina completed US 02.02.02, as well as added test cases for model and control classes + completed UML + updated storyboard
+* Aleena completed
+* Zach completed 
+* Hrittija completed
+* Vidhi completed
+
 
 
 
