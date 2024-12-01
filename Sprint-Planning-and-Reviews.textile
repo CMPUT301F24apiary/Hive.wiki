@@ -24,21 +24,21 @@
 * Vidhi completed test cases, UML, updated storyboard. 
 
 *November 10-17*
-* Dina completed US 01.06.01
+* Dina completed: US 01.06.01, this allowed users to scan a QR code which displayed event details. 
 * Aleena completed
 * Zach completed 
 * Hrittija completed
 * Vidhi completed: Modified User object class to be able to generate a drawable that is based on the first initial of the name. This can be changed to both initials if necessary. User stories: 3.05.01, 3.02.01, 02.01.01.
 
 *November 17-24*
-* Dina completed US 01.06.02, US 01.01.01, US 01.01.02"
+* Dina completed: US 01.06.02, US 01.01.01, US 01.01.02, this allowed users to scan the QR code and either register or unregister for an event."
 * Aleena completed
 * Zach completed 
 * Hrittija completed
 * Vidhi completed QR generation for each event. Qr hash functionalities and admin privileges separation. User stories: 02.01.02.
 
 *November 24-December 2*
-* Dina completed US 02.02.02, as well as added test cases for model and control classes + completed UML + updated storyboard
+* Dina completed: US US 01.08.01, 02.02.02, this warned and returned the user's geolocation to be displayed on a map, Test cases, UML and updated Storyboard.
 * Aleena completed
 * Zach completed 
 * Hrittija completed
