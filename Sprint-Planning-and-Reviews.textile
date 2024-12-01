@@ -28,21 +28,21 @@
 * Aleena completed
 * Zach completed 
 * Hrittija completed
-* Vidhi completed
+* Vidhi completed: Modified User object class to be able to generate a drawable that is based on the first initial of the name. This can be changed to both initials if necessary. User stories: 3.05.01, 3.02.01, 02.01.01.
 
 *November 17-24*
 * Dina completed US 01.06.02, US 01.01.01, US 01.01.02"
 * Aleena completed
 * Zach completed 
 * Hrittija completed
-* Vidhi completed
+* Vidhi completed QR generation for each event. Qr hash functionalities and admin privileges separation. User stories: 02.01.02.
 
 *November 24-December 2*
 * Dina completed US 02.02.02, as well as added test cases for model and control classes + completed UML + updated storyboard
 * Aleena completed
 * Zach completed 
 * Hrittija completed
-* Vidhi completed
+* Vidhi completed: Polish XML. Test cases, UML, storyboard updates. User stories: 2.07.01, 01.04.03.
 
 
 
