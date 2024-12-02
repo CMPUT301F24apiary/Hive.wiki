@@ -34,7 +34,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Perform CRUD operations for events in Firebase | FirebaseController |
-| Manage waiting list and participant list operations | WaitingList, ParticipantList |
+| Manage waiting list, participant list, and invited list operations | WaitingList, ParticipantList, InvitedListController |
 | Enable or disable geolocation for events | Organizer |
 | Notify entrants about lottery results | NotificationController |
 | Handle QR code generation and management | QR |
@@ -43,21 +43,23 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store event details (title, date, location, cost) | Organizer, QR |
-| Link event to waiting list and participant list | EntrantList, ParticipantList |
+| Link event to waiting list, invited list, and participant list | EntrantList, ParticipantList, InvitedList |
 | Manage geolocation settings for entrants | Organizer |
 
-### UserList
+### QR
 | Responsibilities | Collaborators |
 | --- | --- |
-| Maintain a list of users for an event | Event |
-| Manage entrants for event participation | Entrant |
+| Generate QR Code | Event |
+| Interact with Firebase to store QR data | EventController |
+| Allow entrants to sign up via QR code | Entrant |
 
-### EntrantList
+## Lists
+
+### ListController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Generate and manage a list of event entrants | WaitingList, ParticipantList |
-| Conduct lottery draw for participant selection | EventController |
-| Notify entrants about updates | NotificationController |
+| Manage shared operations across all lists | WaitingList, ParticipantList, InvitedList |
+| Provide real-time updates for list operations | FirebaseController |
 
 ### WaitingList
 | Responsibilities | Collaborators |
@@ -65,17 +67,29 @@
 | Store users interested in an event | Entrant, EventController |
 | Notify users about changes in event status | NotificationController |
 
+### InvitedListController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Manage the list of invited users for an event | EventController |
+| Notify invited users about updates and invitations | NotificationController |
+
 ### ParticipantList
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store final list of participants for an event | EntrantList, Organizer |
 | Notify participants about event updates | NotificationController |
 
-### QR
+### CancelledList
 | Responsibilities | Collaborators |
 | --- | --- |
-| Generate and store QR codes for events | EventController, FirebaseController |
-| Provide QR scanning functionality for entrants to access event details | Entrant |
+| Track users who canceled their participation | EventController |
+| Notify canceled users about updates if necessary | NotificationController |
+
+### FinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Maintain a record of confirmed participants for an event | ParticipantList |
+| Provide data for event completion | EventController |
 
 ## Facilities
 
@@ -91,14 +105,6 @@
 | --- | --- |
 | Store and provide facility details for events | Event |
 | Manage services and amenities for organizers | Organizer |
-
-## Images
-
-### ImageController
-| Responsibilities | Collaborators |
-| --- | --- |
-| Upload and manage event images in Firebase | FirebaseController |
-| Provide image data for event UI | EventController |
 
 ## Notifications
 
@@ -121,6 +127,14 @@
 | --- | --- |
 | Manage user preferences for notifications (opt-in, opt-out) | User |
 | Store and retrieve settings from Firebase | FirebaseController |
+
+## Images
+
+### ImageController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Upload and manage event images in Firebase | FirebaseController |
+| Provide image data for event UI | EventController |
 
 ## DB
 
