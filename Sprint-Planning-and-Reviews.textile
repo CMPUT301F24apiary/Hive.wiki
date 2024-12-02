@@ -25,21 +25,21 @@
 
 *November 10-17*
 * Dina completed: US 01.06.01, this allowed users to scan a QR code which displayed event details. 
-* Aleena completed
+* Aleena completed: Started US 02.02.02, the waiting list activity and options page were made.
 * Zach completed 
 * Hrittija completed: Changed the addevents page to add the rest of the parameters, connect it to firebase
 * Vidhi completed: Modified User object class to be able to generate a drawable that is based on the first initial of the name. This can be changed to both initials if necessary. User stories: 3.05.01, 3.02.01, 02.01.01.
 
 *November 17-24*
 * Dina completed: US 01.06.02, US 01.01.01, US 01.01.02, this allowed users to scan the QR code and either register or unregister for an event."
-* Aleena completed
+* Aleena completed US 02.02.02, Waiting List was connected to firebase and made functional. Started completing some hardcoded notification related stories from previous part and started new part to implement notifications.
 * Zach completed 
 * Hrittija completed US 02.04.02(Updating event poster) and all the other details of the event
 * Vidhi completed QR generation for each event. Qr hash functionalities and admin privileges separation. User stories: 02.01.02.
 
 *November 24-December 2*
 * Dina completed: US US 01.08.01, 02.02.02, this warned and returned the user's geolocation to be displayed on a map, Test cases, UML and updated Storyboard.
-* Aleena completed
+* Aleena completed US 01.05.01 and US 01.05.03, added permissions for notifications and worked on user end of notifications.
 * Zach completed 
 * Hrittija completed US 02.06.02,US 02.06.03,US 02.06.04, cancelled list and deleting cancelled events feature, test cases, finalized the UML
 * Vidhi completed: Polish XML. Test cases, UML, storyboard updates. User stories: 2.07.01, 01.04.03.
