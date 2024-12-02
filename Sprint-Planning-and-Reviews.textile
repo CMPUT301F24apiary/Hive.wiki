@@ -42,7 +42,7 @@
 * Aleena completed US 01.05.01 and US 01.05.03, added permissions for notifications and worked on user end of notifications and did test cases, UML and CRC cards.
 * Zach completed: A few miscellaneous bug fixes, 02.07.01,02,03 organizer sending custom notifications to selected, waiting, cancelled entrants. Helped in retrieving and displaying notifications to the user in both android system and in app. Added test cases, and generated final javadocs for the project. 
 * Hrittija completed US 02.06.02,US 02.06.03,US 02.06.04, cancelled list and deleting cancelled events feature, test cases, finalized the UML
-* Vidhi completed: Polish XML. Test cases, UML, storyboard updates. User stories: 2.07.01, 01.04.03.
+* Vidhi completed: Polished XML, bug fixes, organized code. Test cases, comments, UML, storyboard/UI updates. User stories: 2.07.01, 01.04.03.
 
 
 
