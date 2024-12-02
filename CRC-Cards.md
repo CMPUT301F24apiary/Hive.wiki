@@ -3,56 +3,45 @@
 ### ProfileController
 | Responsibilities | Collaborators |
 | --- | --- |
-| DB operations - CRUD | ProfileDB |
-| Create/alter User object with current user's info | User |
+| Manage user profile updates and CRUD operations | User, FirebaseController|
+| Validate user information before database update| NotificationController |
+|Provide access to user profile data for UI| Entrant, Organizer
 
 
 ### User
 | Responsibilities | Collaborators |
 | --- | --- |
-| Name | Event |
-| Username | RoleDelegator |
-| Device ID | DeviceAuthenticator |
-| Profile Picture |  |
-| Email |  |
-| Phone Number |  |
-| Role | |
-| Access event information based on roles ||
-| Get user's lottery entries ||
-| Assign different interface depending on role ||
+| Manage user details (name, email, phone, profile picture)| FirebaseController, NotificationController|
+| Store device ID for login and authentication | DeviceAuthenticator |
+| Handle user role (entrant, organizer, admin) | RoleDelegator |
+| Access and manage event participation (waiting list, notifications) | EventController |
+| Allow user to respond to notifications | Notification |
 
-### RoleDelegator
-| Responsibilities | Collaborators |
-| --- | --- |
-| Delegate roles to users | User |
 
 ### DeviceAuthenticator
 | Responsibilities | Collaborators |
 | --- | --- |
-| ID user based on device ID| User |
-| Work with Firebase for roles and log in| ProfileController |
+|Authenticate user using device ID User |FirebaseController|
+| Manage login for different roles (entrant, organizer, admin)| RoleDelegator |
 
 ## Events
 
 ### EventController
 | Responsibilities | Collaborators |
 | --- | --- |
-| DB operations - CRUD | EventDB |
-| Create/alter Event object with current user's info | Event |
-| Enable / Disable geolocation | Event, Facility |
-| Display chosen entrants | Entrant|
-| Display cancelled entrants | Entrant |
-| Display final list of registered entrants | Entrant |
-| Remove entrants who did not sign up for event | Entrant, Notification |
+| Perform CRUD operations for events in Firebase| FirebaseController |
+| Manage waiting list and participant list operations | WaitingList, ParticipantList |
+| Enable or disable geolocation for events | Organizer |
+| Notify entrants about lottery results | NotificationController|
+| Handle QR code generation and management| QR |
 
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| Title | QR |
-| Date | Facility |
-| Location | UserList |
-| Cost ||
-| Holds reference to QR code ||
+| Store event details (title, date, location, cost) | Organizer, QR |
+| Link event to waiting list and participant list | EntrantList, ParticipantList |
+| Manage geolocation settings for entrants | Organizer |
+
 
 ### UserList (Abstract?)
 | Responsibilities | Collaborators |
