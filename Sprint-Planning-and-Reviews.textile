@@ -39,7 +39,7 @@
 
 *November 24-December 2*
 * Dina completed: US US 01.08.01, 02.02.02, this warned and returned the user's geolocation to be displayed on a map, Test cases, UML and updated Storyboard.
-* Aleena completed US 01.05.01 and US 01.05.03, added permissions for notifications and worked on user end of notifications.
+* Aleena completed US 01.05.01 and US 01.05.03, added permissions for notifications and worked on user end of notifications and did test cases, UML and CRC cards.
 * Zach completed 
 * Hrittija completed US 02.06.02,US 02.06.03,US 02.06.04, cancelled list and deleting cancelled events feature, test cases, finalized the UML
 * Vidhi completed: Polish XML. Test cases, UML, storyboard updates. User stories: 2.07.01, 01.04.03.
